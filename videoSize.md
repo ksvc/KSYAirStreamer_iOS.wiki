@@ -20,6 +20,6 @@ cfg.videoSize = CGSizeMake(960,960);
 ## 黑边填充
 数字不等的情况适用于需要保持画面的固定为横屏的情况, 当界面切换为竖屏,则在左右填充黑边, 将406*720左右补上黑边得到1280*720的画面.
 
-
+![padding](https://ks3-cn-beijing.ksyun.com/ksy.vcloud.sdk/picture/airMirror/padding.png)
 
 
