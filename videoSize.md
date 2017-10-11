@@ -1,7 +1,9 @@
 # 关于视频尺寸的说明
 录屏最后输出视频尺寸是通过 KSYAirTunesConfig.videoSize 来配置的.
 ```
-cfg.videoSize = CGSizeMake(960,960);
+cfg.videoSize = CGSizeMake(720,720);   // 横: 720X404 竖屏: 404*720
+cfg.videoSize = CGSizeMake(960,960);   // 横: 960X540 竖屏: 540*960
+cfg.videoSize = CGSizeMake(1280,1280); // 横: 1280X720 竖屏: 720*1280
 ```
 
 该参数有两个数字,按照CGSize的定义,第一个称为宽,第二个称为高.
